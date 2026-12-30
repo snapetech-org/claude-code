@@ -1,5 +1,8 @@
-
 # Claude Code (Unofficial Source Extraction)
+
+[Provenance](#how-it-leaked) · [Source layout](#project-structure) · [Dependencies](DEPENDENCIES.md) · [Limitations](#disclaimer) · [Scanning](#local-security-scanning)
+
+This is an independent historical source archive. For installation, updates or product support, use the [official Claude Code project](https://github.com/anthropics/claude-code). The dependency notes and file map describe the archived tree. They do not establish a supported or verified build.
 
 Follow me at https://x.com/paidev
 
